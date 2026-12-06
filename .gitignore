@@ -1,0 +1,47 @@
+# --- Secrets ---
+.env
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Training outputs & model weights (store these on the Hugging Face Hub instead) ---
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# --- Data (large/raw files; push datasets to the HF Hub) ---
+data/raw/
+data/processed/
+*.arrow
+
+# --- Experiment tracking ---
+wandb/
+
+# --- Hugging Face cache ---
+.cache/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
